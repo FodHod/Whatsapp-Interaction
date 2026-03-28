@@ -8,9 +8,9 @@ from webdriver_manager.firefox import GeckoDriverManager
 import time
 
 # ── Configuration ────────────────────────────────────────────────────────────
-FIREFOX_PROFILE = "C:/Users/t_wit/AppData/Local/Mozilla/Firefox/Profiles/t029bz99.default-release"
-TARGET          = '"Lexi Freakydeaky 高纹垈 (Gāo Jí Huò) Böhler 🦅🇺🇸🫦🖕👮🏼🍒"'
-MESSAGE         = "I love you my small autist"
+FIREFOX_PROFILE = ""
+TARGET          = '""'
+MESSAGE         = ""
 NUMBER_OF_TIMES = 3        # Number of times to send the message
 WAIT_TIMEOUT    = 5        # Seconds to wait for elements to load
 TIMEOUT_BETWEEN = 60       # Seconds to wait between messages
